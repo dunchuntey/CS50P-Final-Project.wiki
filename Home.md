@@ -1,1 +1,1 @@
-Welcome to the skeletons wiki!
+Welcome to the skeletons wiki.
